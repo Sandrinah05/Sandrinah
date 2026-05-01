@@ -1,6 +1,5 @@
 # Devoir Flutter - L3
 
-Ce dépôt contient les réponses aux exercices de Flutter (Exercice 1, 2 et 3).
 
 ## EXERCICE 1 : Concepts Théoriques
 
